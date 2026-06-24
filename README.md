@@ -1,0 +1,1 @@
+UseDate é uma biblioteca Java projetada para simplificar o trabalho com datas, oferecendo uma API intuitiva e métodos práticos para operações do dia a dia. Desenvolvida para eliminar a complexidade das APIs nativas de data do Java, a UseDate permite que desenvolvedores foquem na lógica de negócio em vez de se preocuparem com detalhes de implementação de datas.
